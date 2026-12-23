@@ -1,0 +1,7 @@
+name: NpcPlugin
+version: '1.0'
+main: de.npc.Main
+api-version: '1.21'
+depend: [Citizens]
+commands:
+  shopnpc: { description: NPCs verwalten, usage: "/shopnpc add <befehl> | /shopnpc remove <id>" }
